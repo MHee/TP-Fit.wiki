@@ -22,7 +22,7 @@ program comes with ABSOLUTELY NO WARRANTY. This is free software, and
 you are welcome to redistribute it under the conditions of
 the [GNU General Public License Version 3](https://raw.githubusercontent.com/MHee/TP-Fit/master/COPYING).
 
-[![GLP3](![GPL3](images/gplv3-88x31.png))](http://www.gnu.org/licenses/gpl-3.0.html)
+[![GLP3](![GPL3](wiki/images/gplv3-88x31.png))](http://www.gnu.org/licenses/gpl-3.0.html)
 
-![GPL3](images/gplv3-88x31.png)
+![GPL3](wiki/images/gplv3-88x31.png)
 [GPL3](images/gplv3-88x31.png)
